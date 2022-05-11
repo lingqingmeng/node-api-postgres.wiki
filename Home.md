@@ -1,3 +1,35 @@
+### savePdf
+
+Updates the PDF stored in the database
+
+#### Parameters:
+
+encoded file
+
+#### Results:
+
+The result field will be a JSON object with the following fields:
+
+   * `solana-core`, software version of this API server
+   * `feature-set`, unique identifier of the current software's feature set
+
+
+#### Example: 
+
+Request: 
+
+```zsh
+curl http://localhost:9001 -X POST -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1, "method":"getVersion"}'
+```
+
+
+Result:  
+
+```zsh
+{ "jsonrpc": "2.0", "result": { "api-server": "1.1.1" }, "id": 1 }
+```
+
 ### getVersion
 
 Returns the current versions running on the node
@@ -10,8 +42,8 @@ None
 
 The result field will be a JSON object with the following fields:
 
-   * `solana-core`, software version of this API server
-   * `feature-set`, unique identifier of the current software's feature set
+   * `api-server`, software version of this API server
+   * `version-number`, unique identifier of the current software's feature set
 
 
 #### Example: 
