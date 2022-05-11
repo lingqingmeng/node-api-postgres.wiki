@@ -4,15 +4,15 @@ Updates the PDF stored in the database
 
 #### Parameters:
 
-encoded file
+   * `encoding`: <string> - (optional) Encoding used for the transaction data. Either "base58" (slow, DEPRECATED), or "base64". (default: "base58").
+   * `header`, header fields for an OAuth registered account
 
 #### Results:
 
 The result field will be a JSON object with the following fields:
 
-   * `encoding`: <string> - (optional) Encoding used for the transaction data. Either "base58" (slow, DEPRECATED), or "base64". (default: "base58").
-   * `header`, header fields for an OAuth registered account
-
+   * `jsonrpc`, unique identifier of the current software's feature set
+   * `result`, result receipt of the hash
 
 #### Example: 
 
