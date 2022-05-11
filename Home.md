@@ -7,7 +7,7 @@ Our nodes accept HTTP requests using the [JSON-RPC 2.0](https://www.jsonrpc.org/
 
 ### createPdf
 
-Updates the PDF stored in the database
+Updates the PDF stored in the database. Updated PDF will typically include a key signed by the user's blockchain wallet address. 
 
 #### Parameters:
 
