@@ -19,6 +19,13 @@ The result field will be a JSON object with the following fields:
 Request: 
 
 ```zsh
-curl http://localhost:8899 -X POST -H "Content-Type: application/json" \
+curl http://localhost:9001 -X POST -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1, "method":"getVersion"}'
+```
+
+
+Result:  
+
+```zsh
+{ "jsonrpc": "2.0", "result": { "api-server": "1.1.1" }, "id": 1 }
 ```
