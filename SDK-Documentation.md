@@ -1,9 +1,17 @@
+Success conditions
+
+```zsh
+npm install --save decentral-sdk
+```
+
+
+
 
 ```js
-let client = require('cosmos-sdk')('http://localhost:45512')
+let client = require('decentral-sdk')('http://localhost:45512')
  
 // create a key
-let key = await client.generateKey({ name: 'matt', passphrase: 'top secret' })
+let key = await client.generateKey({ name: 'matt', passphrase: 'there is no cow level' })
  
  
 // build a transaction
