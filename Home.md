@@ -19,8 +19,11 @@ The result field will be a JSON object with the following fields:
 Request: 
 
 ```zsh
-curl http://localhost:9001 -X POST -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1, "method":"getVersion"}'
+curl -X POST https://content.ondecentral.com/v0/files/upload \
+    --header "Authorization: Bearer <ACCESS_TOKEN>" \
+    --header "Decentral-API-Arg: {\"path\": \"/Accounting/forms/f1040.pdf\"}" \
+    --header "Content-Type: application/octet-stream" \
+    --data-binary @f1040.pdf
 ```
 
 
