@@ -1,3 +1,7 @@
+# API DOCUMENTATION
+
+Our nodes accept HTTP requests using the [JSON-RPC 2.0](https://www.jsonrpc.org/specification) specification.
+
 ## Methods 
 
 
