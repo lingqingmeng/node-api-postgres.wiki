@@ -10,8 +10,8 @@ encoded file
 
 The result field will be a JSON object with the following fields:
 
-   * `solana-core`, software version of this API server
-   * `feature-set`, unique identifier of the current software's feature set
+   * `encoding`: <string> - (optional) Encoding used for the transaction data. Either "base58" (slow, DEPRECATED), or "base64". (default: "base58").
+   * `header`, header fields for an OAuth registered account
 
 
 #### Example: 
