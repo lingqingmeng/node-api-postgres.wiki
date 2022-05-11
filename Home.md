@@ -30,7 +30,11 @@ curl -X POST https://content.ondecentral.com/v0/files/upload \
 Result:  
 
 ```zsh
-{ "jsonrpc": "2.0", "result": { "api-server": "1.1.1" }, "id": 1 }
+{
+  "jsonrpc": "2.0",
+  "result": "2id3YC2jK9G5Wo2phDx4gJVAew8DcY5NAojnVuao8rkxwPYPe8cSwE5GzhEgJA2y8fVjDEo6iR6ykBvDxrTQrtpb",
+  "id": 1
+}
 ```
 
 ### getVersion
@@ -46,7 +50,7 @@ None
 The result field will be a JSON object with the following fields:
 
    * `api-server`, software version of this API server
-   * `version-number`, unique identifier of the current software's feature set
+   * `jsonrpc`, unique identifier of the current software's feature set
 
 
 #### Example: 
